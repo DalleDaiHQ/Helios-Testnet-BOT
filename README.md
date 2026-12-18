@@ -55,7 +55,7 @@ Automate your journey through Helios ecosystem projects - Testnet operations and
 
 1. **Clone Repository**
 ```bash
-git clone https://github.com/DalleDai/Helios-Testnet-BOT.git
+git clone https://github.com/DalleDaiHQ/Helios-Testnet-BOT.git
 cd Helios-Testnet-BOT
 ```
 
@@ -152,35 +152,7 @@ Help us improve:
 - 📢 Share with your community
 
 **Happy Farming! 🚀🌾**  
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
-
-## 🔒 Safety & Support
-
-### ⚠️ Important Disclaimer
-
-* **Testnet Only** – This tool is designed for testnet environments only
-* **No Liability** – Use at your own risk. Developers assume no responsibility
-* **DYOR** – Always do your own research before using any automation tools
-
-### 🛡️ Security Best Practices
-
-* 🔐 Never use Main wallets
-* 🚫 Never expose sensitive credentials
-* 📜 Always review code before execution
-* 💸 Use burner wallets with test tokens only
-
----
-
-### 🙌 Support Our Work
-
-Love this tool? Help us improve:
-
-* ⭐ Star the repository
-* 🔗 Share with your farming community
-* 💎 Use our referral codes (where applicable)
-* 💡 Contribute ideas and code
-
----
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ## 📝 License
 
